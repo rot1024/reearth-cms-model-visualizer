@@ -1,0 +1,30 @@
+{
+  "name": "reearth-cms-model-visualizer",
+  "version": "0.1.0",
+  "description": "Visualize Re:Earth CMS model relationships in a browser",
+  "type": "module",
+  "bin": {
+    "cms-viz": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "@reearth/cms-api": "^0.2.0",
+    "dotenv": "^16.4.5",
+    "hono": "^4.6.14",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
